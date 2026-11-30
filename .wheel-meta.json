@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1034,
+  "structure": "umbrella",
+  "slug": "solicitorsaustralia-114",
+  "project": "law-firms-australia-process-explained-51c12b0fb2ee933a0d5364385",
+  "parent_t1_ref": "solicitorsaustralia-156",
+  "node_role": "feeder",
+  "money_target": "solicitorsaustralia.com.au",
+  "primary_kw": "law firms australia process explained",
+  "intended_url": "https://aumedia.neocities.org/law-firms-australia-process-explained-51c12b0fb2ee933a0d5364385/",
+  "tier": "T2",
+  "writeback_nonce": "cf996feafdc04679",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/solicitorsaustralia-156/",
+      "anchor": "the law firms australia before you start overview",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
